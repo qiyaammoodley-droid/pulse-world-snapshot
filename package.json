@@ -1,0 +1,13 @@
+{
+  "name": "pulse-world-snapshot-board",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node fetch_data.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4",
+    "dotenv": "^17.2.1"
+  }
+}

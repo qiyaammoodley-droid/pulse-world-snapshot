@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulse | Live World Snapshot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">LIVE WORLD SNAPSHOT</p>
+      <h1>Pulse<span>.</span></h1>
+      <p class="subtitle">A small window into what is happening on Earth right now.</p>
+    </div>
+    <div class="live-badge"><span></span> LIVE DATA</div>
+  </header>
+
+  <main>
+    <section>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WEATHER</p>
+          <h2>Current conditions</h2>
+        </div>
+      </div>
+      <div id="weatherGrid" class="weather-grid">
+        <p class="loading">Loading weather...</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-heading controls">
+        <div>
+          <p class="eyebrow">EARTHQUAKES</p>
+          <h2>Recent seismic activity</h2>
+        </div>
+        <label>
+          Show:
+          <select id="magnitudeFilter">
+            <option value="0">All earthquakes</option>
+            <option value="4">Magnitude 4.0+</option>
+            <option value="5">Magnitude 5.0+</option>
+            <option value="6">Magnitude 6.0+</option>
+          </select>
+        </label>
+      </div>
+      <div id="earthquakeList" class="earthquake-list">
+        <p class="loading">Loading earthquakes...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Pulse uses live data from USGS and Open-Meteo.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
